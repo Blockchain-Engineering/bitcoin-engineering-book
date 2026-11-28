@@ -1,0 +1,24 @@
+name: گزارش خطا
+description: گزارش خطای فنی، محتوایی یا لینک خراب
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: شرح مشکل
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: صفحه یا مسیر مرتبط
+      placeholder: src/part-.../lesson.md
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: شواهد و منابع
+    validations:
+      required: false

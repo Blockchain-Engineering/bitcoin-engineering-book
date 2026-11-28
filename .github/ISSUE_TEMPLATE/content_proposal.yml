@@ -1,0 +1,29 @@
+name: پیشنهاد محتوایی یا ساختاری
+description: پیشنهاد درس، اصلاح دامنه یا تغییر ساختار کتاب
+title: "[Proposal]: "
+labels: ["discussion"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: پیشنهاد
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: مسئله و ارزش آموزشی
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: منابع اولیه و شواهد
+    validations:
+      required: false
+  - type: textarea
+    id: impact
+    attributes:
+      label: اثر بر ساختار یا درس‌های موجود
+    validations:
+      required: false
