@@ -32,9 +32,10 @@
 
 1. [راهنمای مشارکت](CONTRIBUTING.md) را مطالعه کنید.
 2. [آیین‌نامهٔ رفتار](CODE_OF_CONDUCT.md) پروژه را بخوانید.
-3. [مسائل باز](https://github.com/Blockchain-Engineering/bitcoin-engineering-book/issues) و [درخواست‌های ادغام](https://github.com/Blockchain-Engineering/bitcoin-engineering-book/pulls) را بررسی کنید.
-4. برای پیشنهادهای بزرگ، از [گفت‌وگوهای پروژه](https://github.com/Blockchain-Engineering/bitcoin-engineering-book/discussions) استفاده کنید.
-5. برای اعلام آمادگی نگارش یا بازنگری درس، قالب مربوط را در بخش Issues ارسال کنید.
+3. [راهنمای جامعهٔ مشارکت‌کنندگان](COMMUNITY.md) را مطالعه کنید.
+4. [مسائل باز](https://github.com/Blockchain-Engineering/bitcoin-engineering-book/issues) و [درخواست‌های ادغام](https://github.com/Blockchain-Engineering/bitcoin-engineering-book/pulls) را بررسی کنید.
+5. برای پیشنهادهای بزرگ، از [گفت‌وگوهای پروژه](https://github.com/Blockchain-Engineering/bitcoin-engineering-book/discussions) استفاده کنید.
+6. برای اعلام آمادگی نگارش یا بازنگری درس، قالب مربوط را در بخش Issues ارسال کنید.
 
 **توجه:** ثبت درخواست نگارش به‌معنای واگذاری یا رزرو خودکار درس نیست. پیش از شروع کار، محدودهٔ مشارکت باید با نگه‌دارندگان هماهنگ شود.
 
