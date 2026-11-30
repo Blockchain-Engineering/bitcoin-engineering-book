@@ -1,0 +1,51 @@
+name: بازبینی فنی
+description: گزارش خطای فنی، ابهام در رفتار پروتکل یا مشکل در منابع
+title: "[بازبینی فنی]: "
+labels: ["documentation"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        از بازبینی فنی کتاب استقبال می‌کنیم. لطفاً تا حد امکان ادعاها و ایرادهای خود را با منابع معتبر و شواهد قابل بررسی همراه کنید.
+
+  - type: textarea
+    id: location
+    attributes:
+      label: محل موردنظر
+      description: نام فصل، عنوان درس، مسیر فایل یا پاراگراف مربوط را مشخص کنید.
+      placeholder: "مثلاً: بخش تراکنش‌ها، درس Serialization"
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: ایراد یا ابهام فنی چیست؟
+      description: مشکل را دقیق توضیح دهید و بگویید کدام بخش از توضیح فعلی نادرست یا مبهم است.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: شواهد و منابع
+      description: پیوند BIP، کد منبع، آزمون، مشخصات فنی یا نتیجه آزمایش قابل بازتولید را ارائه کنید.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: رفتار یا توضیح صحیح
+      description: اگر می‌دانید، رفتار واقعی پروتکل یا توضیح فنی صحیح را بیان کنید.
+    validations:
+      required: false
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: پیشنهاد اصلاح
+      description: در صورت امکان، متن یا راهکار پیشنهادی خود را بنویسید.
+    validations:
+      required: false
