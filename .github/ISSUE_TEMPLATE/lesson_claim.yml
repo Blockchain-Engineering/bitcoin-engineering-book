@@ -1,0 +1,83 @@
+name: درخواست نگارش یا بازنگری درس
+description: اعلام آمادگی برای نگارش، تکمیل یا بازنگری یک درس
+title: "[Lesson claim]: "
+labels: ["documentation"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        پیش از شروع نگارش، این درخواست را ثبت کنید تا نگه‌دارندگان بتوانند محدودهٔ کار را بررسی و از تداخل مشارکت‌ها جلوگیری کنند.
+
+        **ثبت این درخواست به‌معنای واگذاری یا رزرو درس نیست.** لطفاً تا زمان تأیید نگه‌دارندگان و مشخص‌شدن محدودهٔ همکاری، نگارش را به‌عنوان کار پذیرفته‌شده آغاز نکنید.
+
+        برای انتخاب موضوع، فهرست کتاب (`src/SUMMARY.md`) را بررسی کنید.
+
+  - type: input
+    id: lesson
+    attributes:
+      label: عنوان و مسیر دقیق درس
+      description: عنوان درس و مسیر پیشنهادی فایل در مخزن را بنویسید.
+      placeholder: "مثلاً: مدل UTXO — src/part-04/utxo-model.md"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: نوع مشارکت
+      options:
+        - نگارش یک درس جدید
+        - تکمیل یا گسترش درس موجود
+        - بازنگری و اصلاح درس موجود
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: محدودهٔ پیشنهادی کار
+      description: توضیح دهید چه مباحثی را پوشش می‌دهید و چه مواردی خارج از محدوده هستند.
+    validations:
+      required: true
+
+  - type: textarea
+    id: outline
+    attributes:
+      label: طرح اولیهٔ درس
+      description: سرفصل‌ها، مفاهیم اصلی، مثال‌ها و تمرین‌های احتمالی را فهرست کنید.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: منابع و مراجع اولیه
+      description: منابعی مانند BIPها، مستندات رسمی، کد Bitcoin Core و مقالات پژوهشی مرتبط را معرفی کنید.
+    validations:
+      required: true
+
+  - type: input
+    id: timeline
+    attributes:
+      label: زمان‌بندی تقریبی
+      description: چه زمانی می‌توانید طرح اولیه یا پیش‌نویس را ارائه کنید؟
+      placeholder: "مثلاً: طرح اولیه طی یک هفته"
+    validations:
+      required: false
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: تجربه یا توضیحات تکمیلی
+      description: اگر تجربه یا نمونه‌کاری مرتبط دارید، معرفی کنید.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: تأیید شرایط مشارکت
+      options:
+        - label: فهرست درس‌ها و Issueهای باز را بررسی کرده‌ام و می‌دانم ثبت این درخواست به‌تنهایی به‌معنای تأیید یا واگذاری درس نیست.
+          required: true
