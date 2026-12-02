@@ -1,7 +1,7 @@
 name: بازبینی فنی
 description: گزارش خطای فنی، ابهام در رفتار پروتکل یا مشکل در منابع
 title: "[بازبینی فنی]: "
-labels: ["documentation"]
+labels: ["bug"]
 
 body:
   - type: markdown

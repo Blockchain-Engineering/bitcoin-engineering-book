@@ -1,7 +1,7 @@
 name: پیشنهاد محتوایی یا ساختاری
 description: پیشنهاد درس، اصلاح دامنه یا تغییر ساختار کتاب
 title: "[Proposal]: "
-labels: ["documentation"]
+labels: ["enhancement"]
 body:
   - type: textarea
     id: proposal
